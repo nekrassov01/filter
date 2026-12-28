@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.4.2](https://github.com/nekrassov01/filter/compare/v0.4.1...v0.4.2) - 2026-12-28
+
+- Update dependencies by @nekrassov01 in https://github.com/nekrassov01/filter/pull/58
+- Enhance CI dependency security by @nekrassov01 in https://github.com/nekrassov01/filter/pull/60
+- Rename tagpr config by @nekrassov01 in https://github.com/nekrassov01/filter/pull/62
+- Fix tagpr config by @nekrassov01 in https://github.com/nekrassov01/filter/pull/63
+
 ## [v0.4.1](https://github.com/nekrassov01/filter/compare/v0.4.0...v0.4.1) - 2026-09-29
 
 - Support netip.Addr comparisons and IP literals by @nekrassov01 in https://github.com/nekrassov01/filter/pull/47
