@@ -3,4 +3,3 @@
 	releaseBranch = main
 	versionFile = version.go
 	release = draft
-	releaseYAMLPath = .github/tagpr.yml
